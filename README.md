@@ -39,7 +39,7 @@ python karar_matrisi.py
 python ckkv_analiz.py
 ```
 
-> **Not:** Veri setini [Kaggle — Data Analyst Job Postings](https://www.kaggle.com/datasets/lukebarousse/data-analyst-job-postings-google-search) sayfasından indirip `data_jobs.csv` adıyla proje ana dizinine yerleştirdikten sonra `karar_matrisi.py` dosyasını çalıştırabilirsiniz.
+> **Not:** Veri setini [Kaggle — Data Analyst Job Postings]( https://www.kaggle.com/datasets/lukebarousse/data-analyst-job-postings-google-search/ ) sayfasından indirip `data_jobs.csv` adıyla proje ana dizinine yerleştirdikten sonra `karar_matrisi.py` dosyasını çalıştırabilirsiniz.
 
 ## Görev Paylaşımı ve Sonraki Adımlar
 
