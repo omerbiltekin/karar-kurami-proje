@@ -1,0 +1,1 @@
+# karar-kurami-proje
